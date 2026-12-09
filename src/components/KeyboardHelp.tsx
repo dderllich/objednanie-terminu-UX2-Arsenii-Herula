@@ -1,6 +1,6 @@
 const KEYS = [
   { keys: ['Tab'], text: 'presun na ďalší prvok (Shift + Tab späť)' },
-  { keys: ['↑', '↓'], text: 'výber možnosti v zozname (služba, úrad, dátum, čas)' },
+  { keys: ['↑', '↓'], text: 'výber možnosti v zozname (služba, úrad, dátum, čas, pokračovanie)' },
   { keys: ['Enter'], text: 'potvrdenie tlačidla' },
 ];
 
