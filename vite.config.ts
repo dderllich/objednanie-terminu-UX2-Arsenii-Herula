@@ -4,7 +4,15 @@ import tailwindcss from "@tailwindcss/vite";
 import fs from "node:fs";
 import path from "node:path";
 
-import siteConfiguration from "./.figma/make/site.json";
+// Nastavenia dokumentu. Pôvodne boli v súbore .figma/make/site.json, ktorý nie je súčasťou repozitára.
+const siteConfiguration: FigmaSiteConfiguration = {
+  title: "Objednanie termínu na úrade",
+  description:
+    "Prototyp objednania termínu na úrade pre používateľov s obmedzenou motorikou, ovládateľný klávesnicou.",
+  language: "sk",
+  robots: { index: false },
+  accessibility: { addBypassLinks: false },
+};
 
 // Vite config — https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
