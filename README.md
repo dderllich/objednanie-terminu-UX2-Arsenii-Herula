@@ -26,7 +26,7 @@ Požiadavky: [Node.js](https://nodejs.org) (odporúčaná verzia LTS) a Git.
    ```
    pnpm dev
    ```
-5. Otvorte v prehliadači adresu zobrazenú v termináli (zvyčajne `http://localhost:5173`).
+5. Otvorte v prehliadači adresu zobrazenú v termináli (zvyčajne `http://localhost:8443`).
 
 Produkčný build vytvoríte príkazom `pnpm build` (výstup je v priečinku `dist/`).
 
