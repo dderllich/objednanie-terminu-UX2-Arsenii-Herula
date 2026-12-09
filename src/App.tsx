@@ -1,5 +1,5 @@
 import { createElement, FormEvent, ReactNode, useEffect, useRef, useState } from "react";
-
+import KeyboardHelp from './components/KeyboardHelp';<KeyboardHelp />
 type Step = 1 | 2 | 3 | 4 | 5;
 type Outcome = "success" | "error" | null;
 type VoiceStatus = "off" | "listening" | "unrecognized";
@@ -407,7 +407,7 @@ export default function App() {
       <span aria-live="polite" className="sr-only">
         {announced}
       </span>
-
+<KeyboardHelp />
       <header className="site-header">
         <div className="header-inner">
           <button aria-label="Objednanie na úrade — domov" className="brand" onClick={reset}>

@@ -919,3 +919,37 @@
     animation: none;
   }
 }
+.kbd-help {
+  border: 2px solid var(--border, #b9c4d4);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1.25rem;
+}
+.kbd-help summary {
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.kbd-help summary:focus-visible {
+  outline: 3px solid var(--focus, #d9480f);
+  outline-offset: 2px;
+}
+.kbd-help dl { margin: 0.25rem 0 0.5rem; }
+.kbd-help__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  align-items: baseline;
+  padding: 0.35rem 0;
+}
+.kbd-help dt { min-width: 7rem; display: flex; gap: 0.25rem; }
+.kbd-help dd { margin: 0; }
+.kbd-help kbd {
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: 0 0.45rem;
+  font: inherit;
+  font-weight: 700;
+}
